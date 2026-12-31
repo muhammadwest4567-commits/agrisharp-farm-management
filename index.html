@@ -230,5 +230,18 @@
     © 2026 Agrisharp. All rights reserved.
   </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+  const SUPABASE_URL = "https://fazgfictlfukndnnotrd.supabase.co";
+  const SUPABASE_KEY = "sb_publishable_nJVn6IQ6GnhOhkEWPuu2Vw_Ot_DsE5U";
+
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+  );
+
+  console.log("Agrisharp connected!");
+</script>
 </body>
 </html>
