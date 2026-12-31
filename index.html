@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agrisharp | Smart Farm Management</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f8f4;
+      color: #203528;
+    }
+
+    header {
+      background: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e5ebe5;
+    }
+
+    .logo {
+      color: #188348;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #344b3b;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 75px 7%;
+      background: linear-gradient(120deg, #e5f5e9, #f5f8f4);
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 6vw, 52px);
+      max-width: 750px;
+      margin: auto;
+      line-height: 1.2;
+    }
+
+    .hero h1 span {
+      color: #188348;
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: 20px auto;
+      color: #607064;
+      line-height: 1.7;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #188348;
+      color: white;
+      padding: 14px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 55px 7%;
+    }
+
+    .section h2 {
+      text-align: center;
+      margin-bottom: 12px;
+      font-size: 28px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #718074;
+      margin-bottom: 30px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .feature {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #e5ebe5;
+    }
+
+    .feature .emoji {
+      font-size: 30px;
+    }
+
+    .feature h3 {
+      margin: 14px 0 10px;
+      color: #188348;
+    }
+
+    .feature p {
+      color: #68776b;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .bottom {
+      background: #173c29;
+      color: white;
+      text-align: center;
+      padding: 45px 7%;
+    }
+
+    .bottom p {
+      margin-top: 12px;
+      color: #d4e5d9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #718074;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 16px 5%;
+      }
+
+      nav a {
+        margin-left: 9px;
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 55px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">🌱 Agrisharp</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Manage Your Farm <span>Smarter.</span></h1>
+    <p>
+      One platform to manage your livestock, crops, farm finances,
+      workers, feeding records and everyday farm operations.
+    </p>
+    <a href="#features" class="btn">Explore Agrisharp</a>
+  </section>
+
+  <section class="section" id="features">
+    <h2>Everything Your Farm Needs</h2>
+    <p class="subtitle">
+      Keep your farm records organised in one place.
+    </p>
+
+    <div class="features">
+
+      <div class="feature">
+        <div class="emoji">🐄</div>
+        <h3>Livestock Management</h3>
+        <p>Register animals, monitor their health, breeding, pregnancy and births.</p>
+      </div>
+
+      <div class="feature">
+        <div class="emoji">💉</div>
+        <h3>Health & Vaccination</h3>
+        <p>Record diseases, treatments, medication and vaccination schedules.</p>
+      </div>
+
+      <div class="feature">
+        <div class="emoji">🌾</div>
+        <h3>Feed Management</h3>
+        <p>Track feed inventory, consumption, purchases and production costs.</p>
+      </div>
+
+      <div class="feature">
+        <div class="emoji">🌱</div>
+        <h3>Crop Management</h3>
+        <p>Manage seeds, planting activities, farm inputs and harvest records.</p>
+      </div>
+
+      <div class="feature">
+        <div class="emoji">💰</div>
+        <h3>Farm Finances</h3>
+        <p>Monitor expenses, sales, income, operating costs and profitability.</p>
+      </div>
+
+      <div class="feature">
+        <div class="emoji">👨‍🌾</div>
+        <h3>Workers & Activities</h3>
+        <p>Manage workers, salaries, assigned tasks and daily farm activities.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bottom" id="about">
+    <h2>Better Records. Better Farming.</h2>
+    <p>A smarter way to manage your agricultural business.</p>
+  </section>
+
+  <footer>
+    © 2026 Agrisharp. All rights reserved.
+  </footer>
+
+</body>
+</html>
