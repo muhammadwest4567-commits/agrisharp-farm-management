@@ -278,10 +278,15 @@ async function handleAuth(action) {
 
   message.textContent = "Please wait...";
 
-  const result = action === "signup"
-    ? await supabaseClient.auth.signUp({ email, password })
-    : await supabaseClient.auth.signInWithPassword({ email, password });
-
+const result = action === "signup"
+  ? await supabaseClient.auth.signUp({
+      email,
+      password,
+      options: {
+        emailRedirectTo: "https://muhammadwest4567-commits.github.io/agrisharp-farm-management/"
+      }
+    })
+  : await supabaseClient.auth.signInWithPassword({ email, password });
   if (result.error) {
     message.textContent = result.error.message;
   } else if (action === "signup" && !result.data.session) {
