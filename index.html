@@ -242,6 +242,59 @@
   );
 
   console.log("Agrisharp connected!");
+
+document.body.insertAdjacentHTML("beforeend", `
+  <section style="max-width:420px;margin:40px auto;padding:25px;background:white;border-radius:12px;">
+    <h2>Welcome to Agrisharp</h2>
+    <p>Create an account or log in to manage your farm.</p>
+
+    <input id="authEmail" type="email" placeholder="Email address"
+      style="width:100%;padding:12px;margin:8px 0;box-sizing:border-box;">
+
+    <input id="authPassword" type="password" placeholder="Password"
+      style="width:100%;padding:12px;margin:8px 0;box-sizing:border-box;">
+
+    <button id="signupBtn" style="padding:12px;background:#188348;color:white;border:0;border-radius:6px;width:100%;margin-top:10px;">
+      Create Account
+    </button>
+
+    <button id="loginBtn" style="padding:12px;background:#203528;color:white;border:0;border-radius:6px;width:100%;margin-top:10px;">
+      Log In
+    </button>
+
+    <p id="authMessage"></p>
+  </section>
+`);
+
+async function handleAuth(action) {
+  const email = document.getElementById("authEmail").value.trim();
+  const password = document.getElementById("authPassword").value;
+  const message = document.getElementById("authMessage");
+
+  if (!email || !password) {
+    message.textContent = "Please enter your email and password.";
+    return;
+  }
+
+  message.textContent = "Please wait...";
+
+  const result = action === "signup"
+    ? await supabaseClient.auth.signUp({ email, password })
+    : await supabaseClient.auth.signInWithPassword({ email, password });
+
+  if (result.error) {
+    message.textContent = result.error.message;
+  } else if (action === "signup" && !result.data.session) {
+    message.textContent = "Account created. Check your email to confirm registration.";
+  } else {
+    message.textContent = "Welcome to Agrisharp! You are logged in.";
+  }
+}
+
+document.getElementById("signupBtn").onclick = () => handleAuth("signup");
+document.getElementById("loginBtn").onclick = () => handleAuth("login");
+  
+  
 </script>
 </body>
 </html>
